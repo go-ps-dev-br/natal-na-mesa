@@ -25,6 +25,12 @@ function mostrarErro(id, mostrar) {
   if (el) el.hidden = !mostrar;
 }
 
+document.querySelectorAll('a[href*="natal-checkout"]').forEach(function (a) {
+  a.addEventListener('click', function () {
+    if (window.fbq) fbq('track', 'InitiateCheckout', { content_name: 'Natal na Mesa', value: 27.00, currency: 'BRL' });
+  });
+});
+
 document.getElementById('form-leads').addEventListener('submit', function (ev) {
   ev.preventDefault();
   var nome = document.getElementById('f-nome').value.trim();
@@ -60,6 +66,7 @@ document.getElementById('form-leads').addEventListener('submit', function (ev) {
 
   fetch(FORM_RESPONSE_URL, { method: 'POST', mode: 'no-cors', body: dados })
     .then(function () {
+      if (window.fbq) fbq('track', 'Lead', { content_name: 'Natal na Mesa — cardápio enxuto' });
       document.getElementById('conf-nome').textContent = nome.split(' ')[0];
       document.getElementById('form-leads').hidden = true;
       var conf = document.getElementById('confirmacao');

@@ -1,0 +1,89 @@
+:root{
+  --verde:#1e4634; --verde-escuro:#14301f; --creme:#faf4e8; --creme-2:#f3e8d3;
+  --terracota:#b8502f; --terracota-escuro:#96401f; --ouro:#c79a3b; --tinta:#2b2118;
+  --tinta-suave:#5a4a3a; --branco:#fffdf8; --borda:#e3d3b8; --erro:#b3261e;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--tinta);background:var(--creme);line-height:1.6;font-size:17px}
+.container{max-width:880px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.2;color:var(--verde-escuro)}
+h1{font-size:2.1rem;margin:.4em 0}
+h2{font-size:1.6rem;margin:0 0 .6em}
+h3{font-size:1.25rem}
+p{margin:.6em 0}
+a{color:var(--terracota-escuro)}
+
+.topo{background:var(--verde-escuro);color:var(--creme);position:sticky;top:0;z-index:10}
+.topo .container{display:flex;justify-content:space-between;align-items:center;padding-top:10px;padding-bottom:10px}
+.marca{font-weight:bold;letter-spacing:.04em;margin:0;font-size:1.05rem}
+.topo-cta{background:var(--ouro);color:var(--verde-escuro);text-decoration:none;font-weight:bold;padding:8px 14px;border-radius:999px;font-size:.95rem}
+
+.hero{background:linear-gradient(180deg,var(--verde) 0%,var(--verde-escuro) 100%);color:var(--creme);padding:44px 0 40px;text-align:left}
+.hero h1{color:var(--branco);font-size:2.2rem}
+.hero .sub{color:#f0e6d2;font-size:1.08rem}
+.selo{display:inline-block;border:1px solid var(--ouro);color:#f3d9a0;border-radius:999px;padding:4px 12px;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;margin:0}
+.preco-linha{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px;margin:18px 0 6px}
+.preco{font-size:2rem;font-weight:bold;color:#fff}
+.preco small{font-size:1rem;color:#f3d9a0}
+.preco-nota{color:#e8dcc2}
+.botao{display:inline-block;background:var(--terracota);color:#fff;text-decoration:none;font-weight:bold;font-size:1.08rem;padding:15px 26px;border-radius:12px;margin:14px 0 6px;box-shadow:0 3px 0 var(--terracota-escuro);text-align:center}
+.botao:active{transform:translateY(2px);box-shadow:0 1px 0 var(--terracota-escuro)}
+.botao-claro{background:var(--creme-2);color:var(--verde-escuro);box-shadow:0 3px 0 var(--borda)}
+.micro{font-size:.88rem;color:var(--tinta-suave)}
+.hero .micro{color:#d8c9a8}
+.mesa{display:flex;gap:10px;margin-top:26px;align-items:flex-end}
+.prato{display:block;border-radius:50%;background:#fffdf8;border:3px solid #cbb98d;box-shadow:inset 0 0 0 10px #f3e8d3,0 2px 6px rgba(0,0,0,.35)}
+.p1{width:74px;height:74px}.p2{width:52px;height:52px}.p3{width:88px;height:88px}.p4{width:52px;height:52px}.p5{width:66px;height:66px}
+
+.secao{padding:40px 0}
+.secao.fundo{background:var(--branco);border-top:1px solid var(--borda);border-bottom:1px solid var(--borda)}
+.destaque{background:var(--creme-2);border-left:5px solid var(--ouro);padding:14px 18px;border-radius:0 10px 10px 0;font-size:1.05rem}
+.lista-dor li,.recebe li,.receitas li{margin:.45em 0}
+.cartoes{display:flex;flex-wrap:wrap;gap:16px;margin:18px 0}
+.cartao{flex:1 1 240px;background:var(--creme);border:1px solid var(--borda);border-top:5px solid var(--verde);border-radius:12px;padding:18px}
+.cartao h3{margin:.1em 0}
+.para-quem{color:var(--terracota-escuro);font-weight:bold;margin:.1em 0 .6em}
+.fluxo{font-style:italic;color:var(--tinta-suave)}
+.custo{border-top:1px dashed var(--borda);padding-top:10px}
+.custo span{color:var(--tinta-suave);font-size:.92rem}
+.capitulo{margin-top:30px;border-bottom:2px solid var(--ouro);padding-bottom:6px}
+.capitulo-intro{color:var(--tinta-suave);font-style:italic}
+.passos{padding-left:22px}
+.passos li{margin:.7em 0}
+.recebe{list-style:none;padding-left:0}
+.recebe li{padding-left:30px;position:relative}
+.recebe li::before{content:"✓";position:absolute;left:0;color:var(--verde);font-weight:bold}
+.preco-secao{background:var(--verde);color:var(--creme);text-align:left}
+.preco-secao h2{color:#fff}
+.preco-grande{font-size:2.4rem}
+.preco-grande span{display:block;font-size:1.05rem;color:#f3d9a0;font-weight:normal}
+.preco-secao .micro{color:#d8c9a8}
+.garantia{display:flex;gap:20px;align-items:flex-start}
+.selo-garantia{flex:0 0 auto;width:96px;height:96px;border-radius:50%;background:var(--ouro);color:var(--verde-escuro);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:2rem;font-weight:bold;line-height:1;border:4px dashed var(--creme)}
+.selo-garantia small{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+.faq details{background:var(--creme);border:1px solid var(--borda);border-radius:10px;padding:12px 16px;margin:10px 0}
+.faq summary{font-weight:bold;cursor:pointer;color:var(--verde-escuro)}
+.form-caixa{background:var(--branco);border:1px solid var(--borda);border-top:5px solid var(--terracota);border-radius:14px;padding:22px;margin-top:34px}
+.campo{margin:16px 0;border:0;padding:0}
+.campo label,.campo legend{display:block;font-weight:bold;margin-bottom:6px;color:var(--verde-escuro)}
+.campo input[type="text"],.campo input[type="email"],.campo input[type="tel"]{width:100%;padding:12px;border:1px solid var(--borda);border-radius:10px;font-size:1rem;font-family:inherit;background:#fff}
+.opcao{display:flex;gap:10px;align-items:flex-start;font-weight:normal;padding:9px 12px;border:1px solid var(--borda);border-radius:10px;margin:7px 0;background:var(--creme);cursor:pointer}
+.opcao input{margin-top:5px;transform:scale(1.15);flex:0 0 auto}
+.consentimento{background:#fff}
+.erro{color:var(--erro);font-size:.92rem;margin:.4em 0 0}
+.botao-form{width:100%;border:0;cursor:pointer;font-family:inherit;line-height:1.4;min-height:56px;padding:15px 26px}
+.botao-form:disabled{opacity:.6;cursor:wait}
+.confirmacao{border-top:1px dashed var(--borda);margin-top:20px;padding-top:16px}
+.conf-botoes{display:flex;flex-direction:column;gap:4px}
+.rodape{background:var(--verde-escuro);color:#e8dcc2;padding:28px 0;text-align:left}
+.rodape a{color:#f3d9a0}
+.rodape .micro{color:#b7a77f}
+
+@media (min-width:720px){
+  body{font-size:18px}
+  h1{font-size:2.7rem}
+  .hero h1{font-size:2.9rem}
+  .conf-botoes{flex-direction:row;flex-wrap:wrap}
+  .botao-form{width:auto}
+}

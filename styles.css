@@ -87,3 +87,9 @@ a{color:var(--terracota-escuro)}
   .conf-botoes{flex-direction:row;flex-wrap:wrap}
   .botao-form{width:auto}
 }
+
+.hero-foto{width:100%;height:auto;border-radius:16px;margin:18px 0 6px;display:block}
+.previas{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:18px 0}
+.previas figure{margin:0}
+.previas img{width:100%;height:auto;border-radius:12px;border:1px solid rgba(0,0,0,.12)}
+.previas figcaption{font-size:.9rem;text-align:center;margin-top:6px;opacity:.8}

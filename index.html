@@ -2,9 +2,17 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Natal na Mesa — ceia simples, barata e gostosa para o ano todo</title>
-<meta name="description" content="3 cardápios prontos, lista de compras única, cronograma do dia e 24 receitas de poucos passos. R$ 27 no Pix ou cartão, garantia de 7 dias, acesso imediato.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natal na Mesa: ceia completa, simples e barata</title>
+<meta name="description" content="3 cardápios prontos, lista de compras, cronograma do dia e 24 receitas de poucos passos. R$ 27 no Pix ou cartão, garantia de 7 dias.">
+<meta property="og:title" content="Ceia completa para 4 a 6 pessoas por cerca de R$ 97">
+<meta property="og:description" content="Cardápio, lista de compras e passo a passo prontos. R$ 27 no Pix ou cartão.">
+<meta property="og:image" content="https://go-ps-dev-br.github.io/natal-na-mesa/compartilhar.jpg">
+<meta property="og:type" content="website">
+<link rel="preload" as="image" href="ceia.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Serif:wght@700&display=swap">
 <link rel="stylesheet" href="styles.css">
 <!-- Meta Pixel -->
 <script>
@@ -13,308 +21,154 @@ fbq('init','1190722976748546');
 fbq('track','PageView');
 fbq('track','ViewContent',{content_name:'Natal na Mesa',content_type:'product',value:27.00,currency:'BRL'});
 </script>
-<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1190722976748546&ev=PageView&noscript=1"/></noscript>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1190722976748546&ev=PageView&noscript=1"></noscript>
 </head>
 <body>
 
-<header class="topo">
-  <div class="container">
+<header class="topo" id="topo">
+  <figure class="foto">
+    <img src="ceia.jpg" width="1200" height="640" alt="Mesa de ceia com frango assado, batatas, salpicão, arroz e farofa">
+    <figcaption>Imagem ilustrativa</figcaption>
+  </figure>
+  <div class="oferta">
     <p class="marca">Natal na Mesa</p>
-    <a class="topo-cta" href="https://go.ps.dev.br/natal-checkout/">R$ 27 · Pix ou cartão</a>
+    <h1 id="titulo">Ceia completa para 4 a 6 pessoas por cerca de R$ 97</h1>
+    <p class="sub" id="subtitulo">Salpicão, frango assado, arroz, farofa e pavê. Cardápio, lista de compras e passo a passo prontos: você só segue.</p>
+    <a class="botao comprar" href="https://pay.kiwify.com.br/o5meMti">Quero minha ceia pronta: R$ 27</a>
+    <p class="nota">Pagamento único pela Kiwify, Pix ou cartão. Garantia de 7 dias.<br>No Pix, o acesso chega logo após a confirmação.</p>
+    <p class="nota fraca">Os R$ <span id="custo-nota">97</span> são o custo estimado dos ingredientes (dez/2026) e variam conforme o mercado.</p>
   </div>
 </header>
 
-<!-- Seção 1 — Topo -->
-<section class="hero">
-  <div class="container">
-    <p class="selo">Ceia simples · barata · gostosa · para o ano todo</p>
-    <h1>Ceia completa para 4 a 6 pessoas por cerca de R$ 97</h1>
-    <p class="sub">Cardápio, lista de compras e passo a passo prontos. Você só segue. São 3 cardápios (ceia enxuta, família grande e Ano Novo), cronograma do dia e 24 receitas de poucos passos — tudo entregue na hora da compra, os 6 capítulos completos.</p>
-    <img class="hero-foto" src="hero-mesa.jpg" alt="Mesa de Natal posta com os pratos da ceia" width="1080" height="1080">
-    <a class="botao" href="https://go.ps.dev.br/natal-checkout/">Quero minha ceia pronta — R$ 27</a>
-    <p class="micro">Custo estimado dos ingredientes, dez/2026. Garantia de 7 dias. Pix ou cartão, acesso imediato após a confirmação.</p>
-  </div>
-</section>
+<main>
+  <section class="faixa-prazo" id="prazo">
+    <div class="largura">
+      <h2>Ainda dá tempo</h2>
+      <p>Escolha o cardápio, vá ao mercado com a lista e siga a ordem de preparo:</p>
+      <ol class="linha-do-dia">
+        <li><strong>Véspera</strong>Sobremesa na geladeira e frango temperado</li>
+        <li><strong>Manhã</strong>Salpicão e entradas prontos</li>
+        <li><strong>Tarde</strong>Prato principal no forno, arroz depois</li>
+        <li><strong>Última hora</strong>Farofa e mesa montada</li>
+      </ol>
+    </div>
+  </section>
 
-<!-- Seção 2 — Abertura -->
-<section class="secao">
-  <div class="container">
-    <h2>Por que a ceia virou correria e conta alta</h2>
-    <p>A ceia não fica cara na hora de cozinhar. Ela fica cara antes: quando o cardápio nasce de última hora, a compra vira improviso e cada prato escolhido é um prato que você nunca fez.</p>
-    <p>É aí que mora o prejuízo:</p>
-    <ul class="lista-dor">
-      <li><strong>Comprar sem lista</strong> é pagar duas vezes: pelo que faltou e pelo que sobrou sem destino.</li>
-      <li><strong>Escolher prato difícil</strong> é trocar a véspera com a família por uma maratona de forno, com o prato principal no risco.</li>
-      <li><strong>Decidir no mercado, com fome e pressa</strong>, é aceitar o preço do ingrediente da moda — enquanto o frango inteiro, pela referência de dezembro, está a R$ 10,50 o quilo e a ave natalina passa de R$ 29 o quilo (referências de dezembro/2026, coleta datada; confira no seu mercado).</li>
-    </ul>
-    <p>A comida do país não está barata: a cesta básica de novembro/2026 fechou em R$ 1.003,66 no Rio de Janeiro (Dieese/Conab, divulgada em 09/12/2026). Quem monta a ceia no improviso paga essa conta duas vezes — no mercado e na véspera perdida.</p>
-    <p class="destaque">Ceia boa não é ceia difícil. É cardápio curto, lista única, cronograma e receita conhecida. É isso que o Natal na Mesa entrega: a mesa se monta primeiro no papel, e o dia 24 vira execução — não emergência.</p>
-  </div>
-</section>
-
-<!-- Seção 3 — Cardápios -->
-<section class="secao fundo">
-  <div class="container">
-    <h2>Os 3 cardápios prontos</h2>
-    <div class="cartoes">
-      <article class="cartao">
-        <h3>Ceia enxuta</h3>
-        <p class="para-quem">4 a 6 pessoas</p>
-        <p class="fluxo">Salpicão simples → frango assado dourado → arroz festivo + farofa crocante → pavê de chocolate</p>
-        <p>Uma fornada, uma panela de arroz e a geladeira resolve o resto. É a ceia de quem quer a mesa posta sem passar o dia na cozinha.</p>
-        <p class="custo">Custo estimado do cardápio: <strong>R$ 96,86</strong> <span>(estimativa dez/2026 — entre R$ 16,14 e R$ 24,21 por pessoa; conta prato a prato nas receitas)</span></p>
+  <section class="largura">
+    <h2>Escolha a sua mesa</h2>
+    <p>Os três cardápios vêm no plano, cada um com a conta dos ingredientes.</p>
+    <div class="cardapios">
+      <article>
+        <h3>Ceia enxuta</h3><p class="pessoas">4 a 6 pessoas</p>
+        <p>Salpicão, frango assado dourado, arroz festivo, farofa crocante e pavê de chocolate.</p>
+        <p class="custo">R$ 96,86 <small>em ingredientes</small></p>
       </article>
-      <article class="cartao">
-        <h3>Ceia da família grande</h3>
-        <p class="para-quem">10 a 12 pessoas</p>
-        <p class="fluxo">Maionese de festa + tábua de frios → pernil de panela de pressão + tender simples → arroz festivo + farofa de banana + batatas douradas → pudim de leite condensado + rabanada</p>
-        <p>Forno e panela de pressão trabalhando em paralelo: nenhum prato esperando o mesmo equipamento.</p>
-        <p class="custo">Custo estimado do cardápio: <strong>R$ 239,48</strong> <span>(estimativa dez/2026, parcial — o salame da tábua entra em oferta; com a troca do tender pelo lombo defumado, cerca de R$ 209,48 pela referência do lombo cru — o defumado não tem coleta própria nesta referência e costuma custar mais, então vale a etiqueta do seu mercado)</span></p>
+      <article>
+        <h3>Família grande</h3><p class="pessoas">10 a 12 pessoas</p>
+        <p>Maionese, tábua de frios, pernil na pressão, tender, arroz, farofa de banana, batatas, pudim e rabanada.</p>
+        <p class="custo">R$ 239,48 <small>em ingredientes, sem contar o salame da tábua</small></p>
       </article>
-      <article class="cartao">
-        <h3>Ano Novo</h3>
-        <p class="para-quem">6 a 8 pessoas</p>
-        <p class="fluxo">Patês + salada de lentilha da sorte → bacalhau desfiado econômico → arroz de lentilha + salada colorida → mousse de maracujá → ponche de frutas</p>
-        <p>A mesa da virada montada em uma tarde, com o reaproveitamento seguro do que sobrou do Natal.</p>
-        <p class="custo">Custo estimado do cardápio: <strong>R$ 150,47</strong> <span>(estimativa dez/2026 — entre R$ 18,81 e R$ 25,08 por pessoa)</span></p>
+      <article>
+        <h3>Ano Novo</h3><p class="pessoas">6 a 8 pessoas</p>
+        <p>Patês, salada de lentilha, bacalhau desfiado, arroz de lentilha, salada colorida, mousse e ponche.</p>
+        <p class="custo">R$ 150,47 <small>em ingredientes</small></p>
       </article>
     </div>
-    <p class="destaque">A conta, item a item, com preços de referência de dezembro/2026: a ceia enxuta fecha em <strong>R$ 96,86</strong> em ingredientes para 4 a 6 pessoas; a da família grande, em <strong>cerca de R$ 209,48</strong> com as trocas baratas aplicadas pela referência do lombo cru — o lombo defumado da troca não tem coleta própria nesta referência e vale a etiqueta do seu mercado. Cada cardápio mostra os insumos para você conferir no seu mercado — sem promessa de valor fixo, porque preço muda por cidade. O que não muda é o método: lista única, troca nomeada e nenhum ingrediente caro entrando sozinho.</p>
-    <a class="botao" href="https://go.ps.dev.br/natal-checkout/">Quero minha ceia pronta — R$ 27</a>
-    <p class="micro">Pix ou cartão · garantia de 7 dias · acesso imediato</p>
-    <p>Cada cardápio vem com a <strong>lista de compras única</strong>, organizada por seção do mercado e por dia de compra — o que pode comprar dois dias antes e o que é do dia. E com o <strong>cronograma do dia</strong>: véspera (sobremesa e marinada prontas), manhã (entradas), tarde (prato principal), última hora (farofa e montagem). A regra do forno único organiza a sequência para nenhum prato ficar esperando.</p>
-  </div>
-</section>
+    <a class="botao comprar" href="https://pay.kiwify.com.br/o5meMti">Quero os 3 cardápios: R$ 27</a>
+  </section>
 
-<!-- Seção 3b — Prévias reais do material -->
-<section class="secao">
-  <div class="container">
-    <h2>Veja o material por dentro</h2>
-    <p>Estas são páginas reais do produto: a frente e o verso do cardápio para imprimir (com a lista de compras) e um dos cartões de apoio dos capítulos.</p>
-    <div class="previas">
-      <figure><img src="previa-cardapio-frente.jpg" alt="Frente do cardápio da ceia para imprimir" loading="lazy"><figcaption>Cardápio em 1 página — frente</figcaption></figure>
-      <figure><img src="previa-cardapio-verso.jpg" alt="Verso do cardápio com a lista de compras" loading="lazy"><figcaption>Lista de compras — verso</figcaption></figure>
-      <figure><img src="previa-cartao-m2.jpg" alt="Cartão de apoio do capítulo de pratos principais" loading="lazy"><figcaption>Cartão de apoio — pratos principais</figcaption></figure>
+  <section class="fundo">
+    <div class="largura">
+      <h2>Veja o material por dentro</h2>
+      <p>Estas são as duas páginas para imprimir ou mandar no grupo da família. Toque para ampliar.</p>
+      <div class="previas">
+        <a href="previa-cardapios.jpg"><img src="previa-cardapios.jpg" width="760" height="1075" loading="lazy" alt="Página com os três cardápios e o custo estimado de cada um"></a>
+        <a href="previa-lista.jpg"><img src="previa-lista.jpg" width="760" height="1075" loading="lazy" alt="Página com a lista de compras por seção, o cronograma e as regras de conservação"></a>
+      </div>
+      <h3>No plano completo, você também recebe</h3>
+      <ul class="recebe">
+        <li><strong>24 receitas</strong> com ingredientes, rendimento, tempo ativo e trocas baratas</li>
+        <li><strong>Um áudio curto por capítulo</strong> com a ordem de preparo</li>
+        <li><strong>Cartões de apoio</strong> para entradas, marinada, farofa, sobremesa e sobras</li>
+        <li><strong>Ideias para o ano todo</strong>, do almoço de domingo ao aniversário em casa</li>
+      </ul>
+      <details class="receitas">
+        <summary>Ver a lista de receitas</summary>
+        <p><strong>Entradas:</strong> salpicão, maionese de festa, patê de frango, patê de sardinha ou atum, tábua de frios, salada de lentilha.</p>
+        <p><strong>Pratos principais:</strong> frango assado, frango recheado de farofa, pernil na pressão, lombo com laranja, tender com cravo, bacalhau desfiado com batata.</p>
+        <p><strong>Acompanhamentos:</strong> arroz festivo, arroz de lentilha, farofa crocante, farofa de banana, batatas douradas, salada colorida.</p>
+        <p><strong>Sobremesas:</strong> pavê de chocolate, pudim na pressão, mousse de maracujá, rabanada, panetone de pote, manjar de coco.</p>
+      </details>
     </div>
-    <a class="botao" href="https://go.ps.dev.br/natal-checkout/">Quero minha ceia pronta — R$ 27</a>
-    <p class="micro">Pix ou cartão · garantia de 7 dias · acesso imediato</p>
-  </div>
-</section>
+  </section>
 
-<!-- Seção 4 — Receitas -->
-<section class="secao">
-  <div class="container">
-    <h2>As 24 receitas, capítulo por capítulo</h2>
-    <p>Toda receita do Natal na Mesa segue o mesmo contrato: <strong>tempo ativo declarado, meta de até 5 passos, ingredientes de mercado de bairro com substituição barata nomeada, rendimento e a versão ano todo</strong> do prato. Ingrediente caro nunca entra sozinho: entra com a troca econômica ao lado e a conta à mostra.</p>
-
-    <h3 class="capitulo">M1 — Entradas de poucos passos</h3>
-    <p class="capitulo-intro">A mesa abre sem esforço, enquanto o forno trabalha.</p>
-    <ul class="receitas">
-      <li><strong>Salpicão simples de frango</strong> — 5 passos, cerca de 20 minutos ativos. Troca: coxa com sobrecoxa desfiada no lugar do peito. Ano todo: recheio de sanduíche natural.</li>
-      <li><strong>Maionese de festa</strong> — 4 passos. Base industrializada ou ovo pasteurizado, com o motivo declarado. Vagem cara em dezembro? Troca por seleta/ervilha, também declarada.</li>
-      <li><strong>Patê de frango de liquidificador</strong> — 3 passos. Ano todo: lanche da tarde e sanduíche de festa.</li>
-      <li><strong>Patê de sardinha ou atum econômico</strong> — 3 passos. Ano todo: torrada de visita inesperada.</li>
-      <li><strong>Tábua de frios montada sem gastar</strong> — montagem, sem cozinhar. Pouca quantidade do item caro, mesa cheia com frutas e pão.</li>
-      <li><strong>Salada de lentilha da sorte</strong> — 4 passos, a entrada do Ano Novo. Ano todo: salada de almoço de semana.</li>
-    </ul>
-
-    <h3 class="capitulo">M2 — Pratos principais sem mistério</h3>
-    <p class="capitulo-intro">O centro da mesa, sem o medo de errar — e sem o dinheiro indo embora na ave da moda.</p>
-    <ul class="receitas">
-      <li><strong>Frango assado dourado de marinada curta</strong> — 5 passos. O sabor de festa vem da marinada e da farofa, não do preço da ave: frango inteiro a R$ 10,50/kg contra ave natalina a R$ 29,84/kg nas referências de dezembro/2026 (coleta datada; confira no seu mercado).</li>
-      <li><strong>Frango recheado de farofa</strong> — a versão "mesa grande" do frango assado, com o centro do recheio conferido na régua dos 70 °C.</li>
-      <li><strong>Pernil de panela de pressão</strong> — 5 passos, sem forno ocupado por horas. Ano todo: sanduíche de pernil e almoço de domingo.</li>
-      <li><strong>Lombo fatiado ao molho de laranja</strong> — 5 passos, com a laranja barata de dezembro (R$ 3,50/kg na referência coletada).</li>
-      <li><strong>Tender simples com cravo</strong> — 4 passos, com a troca obrigatória ao lado: lombo defumado com o mesmo molho. Na referência adotada de dezembro/2026, o tender está a R$ 50,00/kg (média de R$ 64,24 na pesquisa da UFU) e o lombo cru a R$ 20,00/kg — atenção: o defumado da troca é peça processada, sem coleta própria nesta referência e costuma custar mais que o cru; a receita mostra a conta com a referência e você decide com a sua lista na mão, pela etiqueta do seu mercado.</li>
-      <li><strong>Bacalhau desfiado econômico com batata</strong> — o miúdo dessalgado na geladeira, estendido com batata: o peixe tempera o prato, a batata enche a travessa. Troca por peixe branco de feira declarada.</li>
-    </ul>
-
-    <h3 class="capitulo">M3 — Acompanhamentos que abraçam</h3>
-    <p class="capitulo-intro">É aqui que a mesa fica cheia gastando pouco: arroz, farofa e batata rendem.</p>
-    <ul class="receitas">
-      <li><strong>Arroz festivo</strong> — 4 passos, cenoura ralada cozida junto; passas opcionais em quantidade pequena.</li>
-      <li><strong>Arroz de lentilha</strong> — 4 passos, o arroz do Ano Novo.</li>
-      <li><strong>Farofa crocante</strong> — 3 passos. Troca: óleo no lugar da manteiga (R$ 73,31/kg na cesta de novembro/2026, Dieese/Conab) sem perder a crocância.</li>
-      <li><strong>Farofa de banana</strong> — 3 passos, o doce-salgado da mesa.</li>
-      <li><strong>Batatas douradas</strong> — 4 passos, forno ou panela.</li>
-      <li><strong>Salada colorida de festa</strong> — montagem com molho de 1 minuto. O tomate está a R$ 20,58/kg na cesta de novembro/2026 (Dieese/Conab): a salada pesa em folhas, cenoura e frutas da época, e o tomate entra em quantidade pequena ou opcional.</li>
-    </ul>
-
-    <h3 class="capitulo">M4 — Sobremesas de geladeira e forno rápido</h3>
-    <p class="capitulo-intro">Sobremesa boa de Natal é a que se faz na véspera e espera na geladeira — nenhuma disputa o forno com o frango.</p>
-    <ul class="receitas">
-      <li><strong>Pavê de chocolate</strong> — 4 passos, montado na véspera. Ano todo: pavê de pote para presentear.</li>
-      <li><strong>Pudim de leite condensado de panela de pressão</strong> — 4 passos, sem banho-maria de forno.</li>
-      <li><strong>Mousse de maracujá</strong> — 3 passos, liquidificador e geladeira. Maracujá caro em dezembro: troca por suco concentrado declarada.</li>
-      <li><strong>Rabanada clássica</strong> — 4 passos, o cheiro do Natal, com o óleo na régua certa (até 180 °C).</li>
-      <li><strong>Panetone de pote</strong> — montagem em camadas com o panetone que você ganhou.</li>
-      <li><strong>Manjar de coco com calda de ameixa</strong> — 4 passos, o clássico barato que rende.</li>
-    </ul>
-
-    <h3 class="capitulo">M5 — O ano todo</h3>
-    <p class="capitulo-intro">Receita de Natal que só serve em dezembro é dinheiro parado. Cada prato tem segunda vida:</p>
-    <ul class="receitas">
-      <li><strong>Almoço de domingo em família</strong> — a ceia enxuta virando domingo.</li>
-      <li><strong>Aniversário em casa</strong> — patês, tábua de frios, pernil desfiado para sanduíche e pavê de pote.</li>
-      <li><strong>Reaproveitamento seguro da ceia</strong> — frango vira salpicão e sopa; pernil vira sanduíche e escondidinho; arroz vira bolinho; panetone vira rabanada. Com as regras de conservação conferidas na fonte oficial: sobra guardada em até 2 horas, até 3 dias abaixo de 4 °C na geladeira, reaquecer a 70 °C por completo, uma vez só, congelar etiquetado. Na dúvida, não reaproveita. (ANVISA, RDC 216/2004 e orientação de ceia, conferidas em 19/12/2026.)</li>
-      <li><strong>Bebidas simples para brindar</strong> — ponche de frutas, suco de uva com especiarias e água aromatizada, para a família inteira brindar junto.</li>
-      <li><strong>Congelar o que sobra</strong> — o que congela bem, o que não congela e o prazo doméstico de 30 dias sem termômetro.</li>
-    </ul>
-  </div>
-</section>
-
-<!-- Seção 5 — Como funciona -->
-<section class="secao fundo">
-  <div class="container">
-    <h2>Como funciona</h2>
-    <ol class="passos">
-      <li><strong>Você compra e entra na hora.</strong> O acesso ao club chega logo após a confirmação do pagamento. A primeira lição já entrega o cardápio e a lista para baixar e o plano de 3 dias para montar a ceia.</li>
-      <li><strong>Você escolhe o cardápio e faz a lista.</strong> Ceia enxuta, família grande ou Ano Novo — a lista única sai pronta, por seção do mercado e por dia de compra.</li>
-      <li><strong>Você cozinha seguindo o cronograma.</strong> Cada capítulo tem as receitas em texto, um áudio curto com a ordem de preparo e o truque que salva, material visual para imprimir e um quiz leve de fixação. No dia 24, você executa o cronograma — não improvisa.</li>
-    </ol>
-    <p>O produto é um club na Kiwify: você acessa pelo celular ou pelo computador, baixa o cardápio e a lista em PDF e volta às receitas quando quiser — no Natal, no Ano Novo e no almoço de domingo de qualquer mês.</p>
-  </div>
-</section>
-
-<!-- Seção 6 — O que recebe -->
-<section class="secao">
-  <div class="container">
-    <h2>O que você recebe na hora</h2>
-    <p>Na compra, você recebe <strong>o produto completo, os 6 capítulos (M0 a M5)</strong>:</p>
-    <ul class="recebe">
-      <li>Os 3 cardápios prontos com lista de compras única e cronograma do dia</li>
-      <li>As 24 receitas completas, com tempo ativo, passos, trocas baratas, rendimento e versão ano todo</li>
-      <li>O cardápio da ceia em 1 página + lista de compras em PDF, para imprimir e para mandar no WhatsApp da família</li>
-      <li>Áudio curto de cada capítulo, com a ordem de preparo e o truque que salva</li>
-      <li>Cartões de apoio: entradas em 20 minutos, marinada curta que funciona, farofa perfeita em 3 passos, sobremesa da véspera e "sobrou ceia? 5 destinos seguros"</li>
-      <li>Quiz leve de fixação em cada capítulo e certificado ao fechar os 6 capítulos</li>
-    </ul>
-    <p class="destaque">Nada de área vazia esperando módulo: quem paga encontra a mesa posta.</p>
-  </div>
-</section>
-
-<!-- Seção 7 — Preço -->
-<section class="secao preco-secao">
-  <div class="container">
-    <h2 class="preco-grande">R$ 27 <span>pagamento único, Pix ou cartão</span></h2>
-    <p>Pense no que custa montar a ceia no improviso: a segunda ida ao mercado porque faltou item, o ingrediente caro comprado na pressa, o prato que não deu certo e foi substituído às 18h do dia 24. O Natal na Mesa custa menos que uma dessas emergências — e entrega o plano inteiro: cardápio, lista, cronograma e as 24 receitas, com as trocas baratas calculadas de referências reais de dezembro/2026.</p>
-    <p>A conta que vale é a da sua lista, no seu mercado. O produto mostra os insumos de cada estimativa para você conferir — sem promessa de economia em valor fixo, porque preço muda por cidade e por semana. O que não muda: quem compra com lista e cardápio decide; quem improvisa, paga o que pedirem.</p>
-    <p><strong>Janela de venda: até 31/12/2026, às 23:59.</strong> O Natal é dia 25 e o Ano Novo é dia 31 — o prazo é o calendário, não escassez inventada. Quem entra depois da janela encontra o produto como repertório de festas do ano todo; quem entra agora monta a ceia deste ano com o plano na mão.</p>
-    <p><strong>Ainda dá tempo:</strong> escolha o cardápio, compre tudo em uma ida ao mercado e siga o cronograma. O plano foi feito para quem decide em cima da hora também — lista única, pratos de poucos passos e a ordem do dia já montada, inclusive para quem compra no dia 23 ou 24.</p>
-    <a class="botao" href="https://go.ps.dev.br/natal-checkout/">Montar minha ceia agora — R$ 27</a>
-    <p class="micro">Pagamento processado pela Kiwify. Acesso imediato após a confirmação.</p>
-  </div>
-</section>
-
-<!-- Seção 8 — Garantia -->
-<section class="secao">
-  <div class="container garantia">
-    <div class="selo-garantia" aria-hidden="true">7<br><small>dias</small></div>
-    <div>
-      <h2>7 dias para decidir com a mesa montada</h2>
-      <p>Compre, baixe o cardápio e a lista, monte sua ceia no papel e leia as receitas. Se em até 7 dias você concluir que o Natal na Mesa não é para você, peça o reembolso pela Kiwify e receba seu dinheiro de volta — sem formulário de justificativa, sem letra miúda escondida. O risco de experimentar é nosso; o da véspera improvisada, esse ninguém devolve.</p>
+  <section class="preco">
+    <div class="largura">
+      <h2>O plano inteiro por R$ 27</h2>
+      <p>Pagamento único, sem mensalidade. Você acessa pelo celular ou pelo computador.</p>
+      <a class="botao comprar" href="https://pay.kiwify.com.br/o5meMti">Quero minha ceia pronta: R$ 27</a>
+      <p class="nota"><strong>Vai cozinhar nos próximos dias?</strong> Escolha Pix no checkout. O boleto demora mais para confirmar.</p>
+      <p class="garantia"><strong>Garantia de 7 dias.</strong> Se não for para você, peça o reembolso pela Kiwify dentro do prazo e receba o valor de volta.</p>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- Seção 9 — FAQ -->
-<section class="secao fundo">
-  <div class="container">
-    <h2>Perguntas frequentes</h2>
-    <div class="faq">
-      <details><summary>Serve para quem nunca montou uma ceia?</summary><p>Serve. O produto foi desenhado para quem monta a ceia em casa com forno comum e mercado de bairro: cada receita declara tempo ativo, número de passos (meta de até 5), equipamento usado e o sinal visual de que deu certo — suco claro no frango, por exemplo, além da régua oficial dos 70 °C no centro da peça.</p></details>
-      <details><summary>Meu forno é fraco. Consigo fazer?</summary><p>Consegue. Cada receita declara forno, panela de pressão ou fogão, e o cardápio tem rota de panela: pernil de pressão e bacalhau de fogão montam a ceia sem depender de forno forte. O cronograma segue a regra do forno único para nenhum prato ficar esperando.</p></details>
-      <details><summary>Preciso comprar ingrediente caro?</summary><p>Não. Ingrediente caro nunca entra sozinho: o tender vem com a troca por lombo defumado e a conta ao lado; o bacalhau é o miúdo desfiado estendido com batata, com troca por peixe branco declarada; as castanhas da tábua entram em quantidade pequena e declarada, com a mesa cheia de frutas e pão. Onde o preço de dezembro aperta — tomate, vagem, maracujá — a receita declara a troca.</p></details>
-      <details><summary>Somos só 2 pessoas. Serve?</summary><p>Serve. A ceia enxuta foi montada para 4 a 6 e cada receita declara o rendimento — as quantidades cortam pela metade sem mudar o método, e o capítulo de reaproveitamento transforma o que sobra em almoço de domingo, não em desperdício.</p></details>
-      <details><summary>E se eu comprar agora, já recebo tudo?</summary><p>Recebe. O produto é entregue completo na compra: os 6 capítulos, as 24 receitas, os áudios, os cartões e o PDF do cardápio com a lista. Não há módulo em produção esperando data.</p></details>
-      <details><summary>Serve depois do Natal?</summary><p>Serve o ano inteiro. Cada receita traz a versão ano todo, e o capítulo M5 monta o almoço de domingo, o aniversário em casa e o reaproveitamento seguro das sobras com as regras oficiais de conservação. O Natal passa; o repertório fica.</p></details>
-      <details><summary>Como recebo o acesso?</summary><p>Após a confirmação do pagamento na Kiwify, você recebe o acesso ao club por e-mail e entra pelo celular ou computador. A primeira lição já entrega o cardápio e a lista para baixar.</p></details>
-      <details><summary>Quais são as formas de pagamento?</summary><p>Pix ou cartão no checkout da Kiwify, com acesso imediato após a confirmação. Preço único de R$ 27 à vista.</p></details>
-      <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia: peça o reembolso pela Kiwify dentro do prazo e receba o valor de volta.</p></details>
-      <details><summary>O produto fala de dieta ou "versão leve"?</summary><p>Não. O Natal na Mesa é conforto e família: mesa cheia e comida gostosa, sem calorias, sem culpa e sem compensação. As bebidas do capítulo final são simples e sem álcool como centro, para a família inteira brindar junto.</p></details>
-    </div>
-  </div>
-</section>
+  <section class="largura duvidas">
+    <h2>Dúvidas rápidas</h2>
+    <details><summary>Nunca montei uma ceia. Consigo?</summary><p>Sim. As receitas são de poucos passos, com ingredientes de mercado de bairro, e mostram como saber que o prato está pronto.</p></details>
+    <details><summary>Meu forno é fraco. E agora?</summary><p>Há opções na panela de pressão e no fogão, como o pernil e o bacalhau desfiado.</p></details>
+    <details><summary>Somos só duas pessoas. Serve?</summary><p>Serve. Cada receita informa o rendimento, e você pode fazer metade da ceia enxuta.</p></details>
+    <details><summary>Como recebo?</summary><p>A Kiwify envia o acesso por e-mail depois de confirmar o pagamento. O material é digital: nada chega pelos Correios.</p></details>
+    <details><summary>Vou gastar exatamente o valor do cardápio?</summary><p>Não dá para garantir. Os valores são estimativas de dezembro de 2026, e os preços mudam conforme a cidade e o mercado.</p></details>
+    <p>Outra dúvida? <a href="https://wa.me/5521999776263">Fale com a gente no WhatsApp</a>.</p>
+  </section>
 
-<!-- Seção 10 — Fechamento + formulário -->
-<section class="secao fechamento">
-  <div class="container">
-    <h2>A ceia deste ano já tem data: dia 25</h2>
-    <p>Ela vai nascer de um plano — ou da fila do mercado no dia 24, com o ingrediente caro, o prato que nunca deu certo e a véspera inteira dentro da cozinha. O plano custa R$ 27. O improviso você já conhece o preço.</p>
-    <p>Com o cardápio montado, a lista na mão e as receitas conhecidas, a véspera volta a ser o que ela deveria ser: o dia de reunir a família — não o dia de morar na cozinha.</p>
-    <p class="destaque">Natal na Mesa — R$ 27 no Pix ou cartão, garantia de 7 dias, acesso imediato. Janela de venda até 31/12/2026 às 23:59.</p>
-    <a class="botao" href="https://go.ps.dev.br/natal-checkout/">Montar minha ceia agora — R$ 27</a>
-
-    <div class="form-caixa" id="formulario">
-      <h3>Receba o cardápio da ceia enxuta — de presente</h3>
-      <p>Salpicão simples, frango assado dourado, arroz festivo, farofa crocante e pavê de chocolate: a ceia de 4 a 6 pessoas montada no papel, com a lista de compras resumida para você ir ao mercado uma vez só.</p>
-      <p>Deixe seu nome e e-mail e baixe o cardápio agora (PDF para imprimir + imagem para mandar no WhatsApp da família). Sem spam: durante a janela de Natal e Ano Novo, você recebe os avisos do plano completo — e pode sair quando quiser.</p>
+  <section class="fundo" id="gratis">
+    <div class="largura estreita">
+      <h2>Ainda não decidiu? Leve o cardápio grátis</h2>
+      <p>Baixe o cardápio da ceia enxuta com a lista de compras resumida.</p>
       <form id="form-leads" novalidate>
-        <div class="campo">
-          <label for="f-nome">Seu nome</label>
-          <input id="f-nome" name="nome" type="text" autocomplete="name" required>
-          <p class="erro" id="erro-nome" hidden>Confira o nome — precisa de pelo menos 2 letras.</p>
-        </div>
-        <div class="campo">
-          <label for="f-email">Seu melhor e-mail (é para ele que o cardápio vai)</label>
-          <input id="f-email" name="email" type="email" autocomplete="email" required>
-          <p class="erro" id="erro-email" hidden>Confira o e-mail — parece faltar o @.</p>
-        </div>
-        <div class="campo">
-          <label for="f-whats">Seu WhatsApp (opcional — só se quiser receber o cardápio também por aqui)</label>
-          <input id="f-whats" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="Ex.: 21 99977-6263">
-        </div>
-        <fieldset class="campo">
-          <legend>Sua ceia é para quantas pessoas? (opcional)</legend>
-          <label class="opcao"><input type="radio" name="tamanho" value="2 a 4 pessoas"> 2 a 4 pessoas</label>
-          <label class="opcao"><input type="radio" name="tamanho" value="5 a 8 pessoas"> 5 a 8 pessoas</label>
-          <label class="opcao"><input type="radio" name="tamanho" value="9 pessoas ou mais"> 9 pessoas ou mais</label>
-          <p class="erro" id="erro-tamanho" hidden>Escolha o tamanho da sua ceia.</p>
-        </fieldset>
-        <fieldset class="campo">
-          <legend>O que mais te preocupa nesta ceia? (opcional)</legend>
-          <label class="opcao"><input type="radio" name="preocupacao" value="Gastar muito no mercado"> Gastar muito no mercado</label>
-          <label class="opcao"><input type="radio" name="preocupacao" value="Não ter tempo (passar a véspera na cozinha)"> Não ter tempo (passar a véspera na cozinha)</label>
-          <label class="opcao"><input type="radio" name="preocupacao" value="Errar o prato principal"> Errar o prato principal</label>
-          <label class="opcao"><input type="radio" name="preocupacao" value="O que fazer com o que sobrar depois"> O que fazer com o que sobrar depois</label>
-          <p class="erro" id="erro-preocupacao" hidden>Escolha o que mais te preocupa.</p>
-        </fieldset>
-        <div class="campo">
-          <label class="opcao consentimento"><input type="checkbox" id="f-consentimento" name="consentimento" value="Quero receber o cardápio e os avisos do Natal na Mesa neste e-mail. Posso cancelar quando quiser."> Quero receber o cardápio e os avisos do Natal na Mesa neste e-mail. Posso cancelar quando quiser.</label>
-          <p class="erro" id="erro-consentimento" hidden>Marque a caixinha para receber o cardápio.</p>
-        </div>
-        <button class="botao botao-form" type="submit" id="f-enviar">Quero meu cardápio de presente</button>
-        <p class="erro" id="erro-envio" hidden>Algo não saiu do lugar aqui. Confira sua conexão e tente de novo — ou fale com a gente: web@ps.dev.br · WhatsApp 21 99977-6263.</p>
+        <label for="f-nome">Seu nome</label>
+        <input id="f-nome" type="text" autocomplete="name" aria-describedby="erro-nome">
+        <p class="erro" id="erro-nome" hidden>Escreva seu nome, com pelo menos 2 letras.</p>
+        <label for="f-email">Seu e-mail</label>
+        <input id="f-email" type="email" autocomplete="email" aria-describedby="erro-email">
+        <p class="erro" id="erro-email" hidden>Confira o e-mail. Exemplo: nome@email.com</p>
+        <!-- Os valores abaixo precisam ser idênticos às opções do Google Forms, onde os dois campos são obrigatórios. -->
+        <label for="f-tamanho">Quantas pessoas na ceia?</label>
+        <select id="f-tamanho" aria-describedby="erro-tamanho">
+          <option value="">Escolha</option><option>2 a 4 pessoas</option><option>5 a 8 pessoas</option><option>9 pessoas ou mais</option>
+        </select>
+        <p class="erro" id="erro-tamanho" hidden>Escolha o número de pessoas.</p>
+        <label for="f-preocupacao">O que mais preocupa você?</label>
+        <select id="f-preocupacao" aria-describedby="erro-preocupacao">
+          <option value="">Escolha</option><option>Gastar muito no mercado</option><option>Não ter tempo (passar a véspera na cozinha)</option><option>Errar o prato principal</option><option>O que fazer com o que sobrar depois</option>
+        </select>
+        <p class="erro" id="erro-preocupacao" hidden>Escolha uma opção.</p>
+        <label class="aceite"><input type="checkbox" id="f-consentimento" aria-describedby="erro-consentimento" value="Quero receber o cardápio e os avisos do Natal na Mesa neste e-mail. Posso cancelar quando quiser."><span>Quero receber o cardápio e os avisos do Natal na Mesa neste e-mail. Posso cancelar quando quiser.</span></label>
+        <p class="erro" id="erro-consentimento" hidden>Marque a caixa para continuar.</p>
+        <button class="botao secundario" id="f-enviar" type="submit">Baixar o cardápio grátis</button>
+        <p class="erro" id="erro-envio" hidden>Não foi possível enviar. Confira sua conexão e tente de novo.</p>
       </form>
-      <div class="confirmacao" id="confirmacao" hidden>
-        <h4>Pronto, <span id="conf-nome">você</span>! Seu cardápio está aqui.</h4>
-        <p class="conf-botoes">
-          <a class="botao" href="cardapio-enxuto.pdf" download>Baixar o cardápio da ceia enxuta + lista resumida (PDF)</a>
-          <a class="botao botao-claro" href="cardapio-enxuto-whatsapp.png" download>Baixar a imagem para WhatsApp</a>
-        </p>
-        <p>O que você acabou de baixar:</p>
-        <ul>
-          <li>O cardápio completo da ceia enxuta (4–6 pessoas): salpicão simples → frango assado dourado → arroz festivo + farofa crocante → pavê de chocolate</li>
-          <li>A lista de compras resumida, por seção do mercado</li>
-          <li>O cronograma resumido do dia: véspera (sobremesa e marinada), manhã (entradas), tarde (prato principal), última hora (farofa e montagem)</li>
-        </ul>
-        <p>Mande o cardápio para quem da família vai dividir a cozinha com você — ceia decidida em família é ceia sem improviso.</p>
-        <p><strong>Quer a mesa inteira resolvida?</strong> O Natal na Mesa completo tem os 3 cardápios (enxuta, família grande e Ano Novo), a lista única detalhada, o cronograma completo e as 24 receitas com troca barata declarada — entrega completa na compra, R$ 27 no Pix ou cartão e garantia de 7 dias. Janela de venda até 31/12/2026 às 23:59.</p>
-        <a class="botao" href="https://go.ps.dev.br/natal-checkout/">Conhecer o plano completo</a>
-        <p class="micro">Baixe agora pelos botões acima — o cardápio não vai por e-mail. Qualquer dúvida: web@ps.dev.br · WhatsApp 21 99977-6263.</p>
+      <div id="confirmacao" tabindex="-1" hidden>
+        <h3>Pronto, <span id="conf-nome"></span>! Baixe seu cardápio:</h3>
+        <p><a href="cardapio-enxuto.pdf" download>PDF para imprimir</a></p>
+        <p><a href="cardapio-enxuto-whatsapp.png" download>Imagem para o WhatsApp</a></p>
+        <p>Quer também as 24 receitas completas?</p>
+        <a class="botao comprar" href="https://pay.kiwify.com.br/o5meMti">Quero o plano completo: R$ 27</a>
       </div>
     </div>
-  </div>
-</section>
+  </section>
+</main>
 
-<footer class="rodape">
-  <div class="container">
-    <p><strong>Natal na Mesa</strong> — ceia simples, barata e gostosa para o ano todo.</p>
-    <p>Suporte: <a href="mailto:web@ps.dev.br">web@ps.dev.br</a> · <a href="https://wa.me/5521999776263">WhatsApp 21 99977-6263</a></p>
-    <p class="micro">Preços citados são estimativas com referências de dezembro/2026 (Dieese/Conab e coleta datada) — confira no seu mercado. Regras de conservação conferidas na RDC 216/2004 e na orientação da Anvisa em 19/12/2026.</p>
+<footer>
+  <div class="largura">
+    <p><strong>Natal na Mesa</strong></p>
+    <p><a href="mailto:web@ps.dev.br">web@ps.dev.br</a> · <a href="https://wa.me/5521999776263">WhatsApp 21 99977-6263</a></p>
+    <p>Preços estimados com referências de dezembro de 2026 (Dieese/Conab e coleta própria).</p>
   </div>
 </footer>
 
+<div class="barra" id="barra" hidden><a class="botao comprar" href="https://pay.kiwify.com.br/o5meMti">Quero minha ceia: R$ 27</a></div>
 <script src="app.js"></script>
 </body>
 </html>

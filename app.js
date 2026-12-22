@@ -25,6 +25,18 @@ function mostrarErro(id, mostrar) {
   if (el) el.hidden = !mostrar;
 }
 
+// Repassa UTMs e fbclid da URL da página para o checkout (origem da venda rastreável)
+(function () {
+  var p = new URLSearchParams(window.location.search);
+  var chaves = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid'];
+  var extras = [];
+  chaves.forEach(function (k) { if (p.get(k)) extras.push(k + '=' + encodeURIComponent(p.get(k))); });
+  if (!extras.length) return;
+  document.querySelectorAll('a[href*="natal-checkout"]').forEach(function (a) {
+    a.href = a.href + (a.href.indexOf('?') >= 0 ? '&' : '?') + extras.join('&');
+  });
+})();
+
 document.querySelectorAll('a[href*="natal-checkout"]').forEach(function (a) {
   a.addEventListener('click', function () {
     if (window.fbq) fbq('track', 'InitiateCheckout', { content_name: 'Natal na Mesa', value: 27.00, currency: 'BRL' });
@@ -45,8 +57,8 @@ document.getElementById('form-leads').addEventListener('submit', function (ev) {
   mostrarErro('erro-nome', !nomeOk); ok = ok && nomeOk;
   var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
   mostrarErro('erro-email', !emailOk); ok = ok && emailOk;
-  mostrarErro('erro-tamanho', !tamanho); ok = ok && !!tamanho;
-  mostrarErro('erro-preocupacao', !preocupacao); ok = ok && !!preocupacao;
+  mostrarErro('erro-tamanho', false);
+  mostrarErro('erro-preocupacao', false);
   mostrarErro('erro-consentimento', !consent.checked); ok = ok && consent.checked;
   mostrarErro('erro-envio', false);
   if (!ok) return;
@@ -59,8 +71,8 @@ document.getElementById('form-leads').addEventListener('submit', function (ev) {
   dados.append(ENTRY.nome, nome);
   dados.append(ENTRY.email, email);
   if (whats) dados.append(ENTRY.whatsapp, whats);
-  dados.append(ENTRY.tamanho, tamanho.value);
-  dados.append(ENTRY.preocupacao, preocupacao.value);
+  if (tamanho) dados.append(ENTRY.tamanho, tamanho.value);
+  if (preocupacao) dados.append(ENTRY.preocupacao, preocupacao.value);
   dados.append(ENTRY.consentimento, consent.value);
   dados.append(ENTRY.origem, origemDaUrl());
 
